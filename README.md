@@ -2,7 +2,7 @@
 
 Small patches for Patchmanager 3 on Sailfish OS.
 
-Currently tested on Jolla Phone 2026 with Sailfish OS 5.2.0.17, 5.2.0.18, 5.2.0.20 and 5.2.0.22
+Currently tested on Jolla Phone 2026 with Sailfish OS 5.2.0.17, 5.2.0.18, 5.2.0.20, 5.2.0.22 and 5.2.0.23
 
 ## Patches
 
@@ -41,7 +41,9 @@ They can be installed manually or through the Patchmanager Web Catalog when avai
 
 Current versions are made for:
 
-- Sailfish OS 5.2.0.17, 5.2.0.18, 5.2.0.20 and 5.2.0.22
+- Sailfish OS 5.2.0.17, 5.2.0.18, 5.2.0.20, 5.2.0.22 and 5.2.0.23
 - Jolla Phone 2026
 
 System QML files may change between Sailfish OS releases, so compatibility should be checked after an OS update.
+
+On 5.2.0.23, both patches were functionally tested after restoring Patchmanager's missing preload registration following the OTA. If all patches stop working after an update, check `/etc/ld.so.preload` and verify that the Patchmanager preload library is loaded in the affected process. Restart affected services after restoring the registration. Do not remove unrelated preload entries.
